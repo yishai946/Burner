@@ -3,7 +3,8 @@ dist/
 build/
 __pycache__/
 *.spec
-
+.venv
+.python-version
 # personal data and local files
 history.json
 history.json.tmp
